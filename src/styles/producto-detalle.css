@@ -1,0 +1,227 @@
+/* Notificación de producto añadido */
+.notification {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background-color: #10B981;
+  color: white;
+  padding: 15px 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  z-index: 3000;
+  animation: slideInRight 0.3s ease, fadeOut 0.3s ease 2.7s;
+}
+
+.notification span {
+  font-weight: 600;
+}
+
+/* Selección de color */
+.color-selection {
+  margin-bottom: 2rem;
+}
+
+.color-selection h4 {
+  margin-bottom: 1rem;
+}
+
+.color-options {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+  margin-bottom: 0.5rem;
+}
+
+.color-option {
+  width: 40px;
+  height: 40px;
+  border: 3px solid transparent;
+  border-radius: 50%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  color: transparent;
+  transition: all 0.3s ease;
+  font-size: 0.8rem;
+}
+
+.color-option:hover {
+  transform: scale(1.1);
+}
+
+.color-option.selected {
+  border-color: var(--primary-color);
+  color: #000;
+  transform: scale(1.1);
+}
+
+.color-option.selected[style*="background-color: #000000"],
+.color-option.selected[style*="background-color: #000"] {
+  color: white;
+}
+
+.selected-color-text {
+  font-size: 0.9rem;
+  color: var(--text-light);
+  font-style: italic;
+}
+
+/* Mejoras en selección de talla */
+.size-options {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.size-option {
+  width: 50px;
+  height: 50px;
+  border: 2px solid var(--gray-border);
+  background: white;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-weight: 600;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.size-option:hover {
+  border-color: var(--primary-color);
+  transform: translateY(-2px);
+}
+
+.size-option.selected {
+  border-color: var(--primary-color);
+  background-color: var(--primary-color);
+  color: white;
+  transform: translateY(-2px);
+}
+
+.size-option:disabled {
+  background-color: var(--gray-light);
+  color: var(--text-light);
+  cursor: not-allowed;
+  transform: none;
+}
+
+.size-option:disabled:hover {
+  border-color: var(--gray-border);
+  transform: none;
+}
+
+/* Resumen de selección */
+.selection-summary {
+  background-color: var(--gray-light);
+  padding: 1rem;
+  border-radius: 8px;
+  margin-bottom: 1.5rem;
+  border-left: 4px solid var(--primary-color);
+}
+
+.selection-summary h4 {
+  margin: 0 0 0.5rem 0;
+  color: var(--text-dark);
+}
+
+.selection-summary p {
+  margin: 0;
+  color: var(--text-light);
+  font-weight: 500;
+}
+
+/* Mejoras en el botón de agregar al carrito */
+.add-to-cart-btn:disabled {
+  background-color: var(--gray-border);
+  color: var(--text-light);
+  cursor: not-allowed;
+  transform: none;
+}
+
+.add-to-cart-btn:disabled:hover {
+  background-color: var(--gray-border);
+  transform: none;
+}
+
+/* Mejoras en las miniaturas de imágenes */
+.image-thumbnails {
+  display: flex;
+  gap: 0.8rem;
+  flex-wrap: wrap;
+}
+
+.thumbnail {
+  width: 80px;
+  height: 80px;
+  border: 2px solid transparent;
+  border-radius: 8px;
+  overflow: hidden;
+  cursor: pointer;
+  background: none;
+  padding: 0;
+  transition: all 0.3s ease;
+}
+
+.thumbnail:hover {
+  border-color: var(--gray-border);
+  transform: translateY(-2px);
+}
+
+.thumbnail.active {
+  border-color: var(--primary-color);
+  transform: translateY(-2px);
+}
+
+.thumbnail img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+/* Animaciones */
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+@keyframes fadeOut {
+  from {
+    opacity: 1;
+  }
+  to {
+    opacity: 0;
+  }
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .color-options {
+    gap: 0.6rem;
+  }
+  
+  .color-option {
+    width: 35px;
+    height: 35px;
+  }
+  
+  .size-option {
+    width: 45px;
+    height: 45px;
+  }
+  
+  .notification {
+    top: 10px;
+    right: 10px;
+    left: 10px;
+    text-align: center;
+  }
+}
