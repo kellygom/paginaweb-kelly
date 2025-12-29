@@ -1,0 +1,13 @@
+{
+  "files": {
+    "main.css": "/paginaweb-kelly/static/css/main.94a3aa8b.css",
+    "main.js": "/paginaweb-kelly/static/js/main.964db003.js",
+    "index.html": "/paginaweb-kelly/index.html",
+    "main.94a3aa8b.css.map": "/paginaweb-kelly/static/css/main.94a3aa8b.css.map",
+    "main.964db003.js.map": "/paginaweb-kelly/static/js/main.964db003.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.94a3aa8b.css",
+    "static/js/main.964db003.js"
+  ]
+}
